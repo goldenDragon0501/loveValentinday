@@ -43,7 +43,7 @@ function StoryViewer({ day, state, onClose }: { day: number; state: State; onClo
       ref={ref}
       onClose={onClose}
       onClick={(e) => e.target === e.currentTarget && ref.current?.close()}
-      aria-label={`Historia del día ${day}`}
+      aria-label={`Receta del día ${day}`}
       className="m-auto h-[min(92dvh,860px)] w-[min(100vw-16px,calc(min(92dvh,860px)*0.56))] overflow-hidden rounded-[34px] bg-rose-ink p-0 text-white shadow-2xl backdrop:bg-transparent"
       style={{ animation: "pop-in .5s var(--ease-soft)" }}
     >
@@ -76,7 +76,7 @@ function StoryViewer({ day, state, onClose }: { day: number; state: State; onClo
             <p className="truncate font-bold">Día {day} · {short(day)}</p>
             <p className="truncate text-sm text-white/75">{state === "preview" ? preview.note : label(day)}</p>
           </div>
-          <button type="button" onClick={() => ref.current?.close()} aria-label="Cerrar historia" className="btn3d sm icon-only cream">
+          <button type="button" onClick={() => ref.current?.close()} aria-label="Cerrar receta" className="btn3d sm icon-only cream">
             <Icon name="close" className="size-5" />
           </button>
         </div>
@@ -156,10 +156,10 @@ function StoryViewer({ day, state, onClose }: { day: number; state: State; onClo
           </div>
           {slides > 1 && (
             <div className="flex gap-2">
-              <button type="button" onClick={prev} disabled={slide === 0} aria-label="Historia anterior" className="btn3d sm icon-only cream disabled:opacity-40">
+              <button type="button" onClick={prev} disabled={slide === 0} aria-label="Receta anterior" className="btn3d sm icon-only cream disabled:opacity-40">
                 <Icon name="left" className="size-5" />
               </button>
-              <button type="button" onClick={next} disabled={slide === slides - 1} aria-label="Historia siguiente" className="btn3d sm icon-only cream disabled:opacity-40">
+              <button type="button" onClick={next} disabled={slide === slides - 1} aria-label="Receta siguiente" className="btn3d sm icon-only cream disabled:opacity-40">
                 <Icon name="right" className="size-5" />
               </button>
             </div>
@@ -220,7 +220,7 @@ export function Stories() {
         <div className="text-center">
           <Reveal><Eyebrow icon="calendar" className="justify-center">Del 1 al 14 de febrero</Eyebrow></Reveal>
           <Reveal delay={0.08} as="h2" className="mx-auto mt-4 max-w-4xl font-display text-[clamp(2.6rem,6vw,5rem)] font-bold leading-[1.02]">
-            14 historias, <span className="font-script font-normal text-water">un corazón al día</span>
+            14 recetas, <span className="font-script font-normal text-water">un corazón al día</span>
           </Reveal>
           <Reveal delay={0.16} as="p" className="mx-auto mt-5 max-w-2xl text-[clamp(1.1rem,1.6vw,1.3rem)] text-muted">
             Cada corazón guarda una receta de Pedro. Se abre a las {site.openTime} de su fecha y se queda abierto para ti.
