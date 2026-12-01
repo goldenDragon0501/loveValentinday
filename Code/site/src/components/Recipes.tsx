@@ -81,12 +81,12 @@ export function Recipes() {
       </div>
       <div className="mx-auto max-w-7xl px-5">
         <div className="flex flex-wrap items-end justify-between gap-6">
-          <div className="max-w-3xl">
+          <div className="max-w-3xl lg:min-w-0 lg:max-w-none lg:flex-1">
             <Reveal><Eyebrow icon="whisk">Recetas de Pedro</Eyebrow></Reveal>
-            <Reveal as="h2" delay={0.08} className="mt-4 font-display text-[clamp(2.4rem,5.2vw,4.4rem)] font-bold leading-[1.03]">
-              Dulces recetas <span className="font-script font-normal text-water">en cada corazón</span>
+            <Reveal as="h2" delay={0.08} className="mt-4 font-display text-[clamp(2.4rem,5.2vw,4.4rem)] font-bold leading-[1.03] lg:whitespace-nowrap">
+              Dulces recetas <span className="whitespace-nowrap font-script font-normal text-water">en cada corazón</span>
             </Reveal>
-            <Reveal as="p" delay={0.16} className="mt-5 text-lg text-muted">
+            <Reveal as="p" delay={0.16} className="mt-5 max-w-3xl text-lg text-muted">
               Algunas de las recetas del calendario, con el paso a paso de Pedro en su canal de YouTube. En tu calendario encontrarás cada receta lista para descargar.
             </Reveal>
           </div>

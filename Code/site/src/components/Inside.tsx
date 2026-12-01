@@ -88,12 +88,12 @@ export function Inside() {
         <span className="absolute right-[7%] bottom-[25%] text-3xl opacity-15 anim-sway" style={{ "--dur": "7s", "--delay": "2s" } as React.CSSProperties}>🍓</span>
       </div>
       <div className="mx-auto max-w-7xl px-5">
-        <div className="max-w-3xl">
+        <div className="max-w-3xl lg:max-w-none">
           <Reveal><Eyebrow icon="rolling-pin">¿Qué encontrarás dentro?</Eyebrow></Reveal>
-          <Reveal as="h2" delay={0.08} className="mt-4 font-display text-[clamp(2.4rem,5.2vw,4.4rem)] font-bold leading-[1.03]">
-            Dulces recetas <span className="font-script font-normal text-water">en cada corazón</span>
+          <Reveal as="h2" delay={0.08} className="mt-4 font-display text-[clamp(2.4rem,5.2vw,4.4rem)] font-bold leading-[1.03] lg:whitespace-nowrap">
+            Dulces recetas <span className="whitespace-nowrap font-script font-normal text-water">en cada corazón</span>
           </Reveal>
-          <Reveal as="p" delay={0.16} className="mt-5 text-lg text-muted">Pasa el cursor sobre las fichas: se acercan, se inclinan y empujan a las demás.</Reveal>
+          <Reveal as="p" delay={0.16} className="mt-5 max-w-3xl text-lg text-muted">Pasa el cursor sobre las fichas: se acercan, se inclinan y empujan a las demás.</Reveal>
         </div>
         <Deck />
       </div>
