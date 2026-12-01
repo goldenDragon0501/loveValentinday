@@ -98,19 +98,19 @@ export default function ComprarPage() {
             <ol className="space-y-3 text-ink/70">
               <li className="flex gap-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose/10 text-sm font-bold text-rose">1</span>
-                <span>Escríbenos para coordinar tu compra</span>
+                <span>Escríbenos para coordinar tu compra.</span>
               </li>
               <li className="flex gap-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose/10 text-sm font-bold text-rose">2</span>
-                <span>Realiza el pago directamente</span>
+                <span>Realiza el pago directamente.</span>
               </li>
               <li className="flex gap-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose/10 text-sm font-bold text-rose">3</span>
-                <span>Recibe tu enlace personal de acceso al calendario</span>
+                <span>Recibe tu enlace personal de acceso al calendario.</span>
               </li>
               <li className="flex gap-3">
                 <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rose/10 text-sm font-bold text-rose">4</span>
-                <span>Disfruta una receta nueva cada día del 1 al 14 de febrero</span>
+                <span>Disfruta una receta nueva cada día del 1 al 14 de febrero.</span>
               </li>
             </ol>
           </div>
