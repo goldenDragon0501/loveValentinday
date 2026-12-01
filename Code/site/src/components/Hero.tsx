@@ -22,7 +22,7 @@ export function Hero() {
   return (
     <section id="inicio" className="hero" aria-labelledby="hero-title">
       <picture className="hero-bg">
-        {sources("portrait", 1440, 1080, "(max-aspect-ratio: 4/5)")}
+        {sources("portrait", 1440, 1080, "(max-aspect-ratio: 5/8)")}
         {sources("square", 2048, 1200, "(max-aspect-ratio: 13/10)")}
         {sources("landscape", 2560, 1600)}
         <img src="/img/cover-landscape-1600.jpg" alt="" fetchPriority="high" decoding="async" />
